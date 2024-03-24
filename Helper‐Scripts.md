@@ -25,21 +25,35 @@ Automated Creation of Self-Signed Certificate for using Microsoft-Extractor-Suit
 **Helpful Commands**  
 
 List Certificate(s) for 'Invictus_IR-App'  
-`Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Select-Object Thumbprint,Subject,NotBefore,NotAfter,FriendlyName | Sort-Object NotBefore`  
+```powershell
+Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Select-Object Thumbprint,Subject,NotBefore,NotAfter,FriendlyName | Sort-Object NotBefore
+```  
 
 Delete Self-Signed Certificate from Current User Certificate Store  
-`Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Where-Object {$_.Thumbprint -match "<Thumbprint>"} | Remove-Item`  
+```powershell
+Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Where-Object {$_.Thumbprint -match "<Thumbprint>"} | Remove-Item
+```  
 
 Authenticate w/ Certificate  
-`Connect-MgGraph -TenantId "<TenantId>" -AppId "<AppId>" -CertificateThumbprint "<CertificateThumbprint>"`  
+```powershell
+Connect-MgGraph -TenantId "<TenantId>" -AppId "<AppId>" -CertificateThumbprint "<CertificateThumbprint>"`  
+```
 
 Export the generated certificate with a private key to a password protected PFX file  
-`$CertPassword = ConvertTo-SecureString -String "<CertPassword>" -Force -AsPlainText`  
-`Export-PfxCertificate -Cert "Cert:\CurrentUser\My\<CertificateThumbprint>" -FilePath "$env:USERPROFILE\Desktop\Invictus_IR-App.pfx" -Password $CertPassword | Out-Null`  
+```powershell
+$CertPassword = ConvertTo-SecureString -String "<CertPassword>" -Force -AsPlainText  
+```
+```powershell
+Export-PfxCertificate -Cert "Cert:\CurrentUser\My\<CertificateThumbprint>" -FilePath "$env:USERPROFILE\Desktop\Invictus_IR-App.pfx" -Password $CertPassword | Out-Null
+```  
 
 Add PFX file to the Certificate Store on a different computer  
-`$CertPassword = ConvertTo-SecureString -String "<CertPassword>" -Force -AsPlainText`  
-`Import-PfxCertificate -FilePath "$env:USERPROFILE\Desktop\Invictus_IR-App.pfx" -CertStoreLocation Cert:\CurrentUser\My -Password $CertPassword`  
+```powershell
+$CertPassword = ConvertTo-SecureString -String "<CertPassword>" -Force -AsPlainText  
+``` 
+```powershell
+Import-PfxCertificate -FilePath "$env:USERPROFILE\Desktop\Invictus_IR-App.pfx" -CertStoreLocation Cert:\CurrentUser\My -Password $CertPassword
+```  
 
 ## Updater.ps1
 Coming soon.
