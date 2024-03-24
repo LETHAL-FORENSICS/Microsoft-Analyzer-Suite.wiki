@@ -17,7 +17,7 @@ Automated Creation of Self-Signed Certificate for using Microsoft-Extractor-Suit
 3.) Upload public certificate (e.g. Invictus_IR-App.cer)  
 4.) Add API permissions (e.g. IdentityRiskEvent.Read.All, AuditLogsQuery.Read.All, etc.)  
 5.) Request permissions &#8594; Grant admin consent for your application  
-6.) Specify App-only access for authentication and authorization when using Microsoft-Extractor-Suite functions.
+6.) Specify App-only access for authentication and authorization when using Microsoft-Extractor-Suite functions
 
 `Get-RiskyDetections -Application`  
 
