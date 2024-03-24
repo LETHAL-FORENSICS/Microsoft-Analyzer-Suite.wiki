@@ -25,7 +25,7 @@ Automated Creation of Self-Signed Certificate for using Microsoft-Extractor-Suit
 **Helpful Commands**  
 
 List Certificate(s) for 'Invictus_IR-App'  
-```Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Select-Object Thumbprint,Subject,NotBefore,NotAfter,FriendlyName | Sort-Object NotBefore```  
+`Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Select-Object Thumbprint,Subject,NotBefore,NotAfter,FriendlyName | Sort-Object NotBefore`  
 
 Delete Self-Signed Certificate from Current User Certificate Store  
 `Get-ChildItem -Path "Cert:\CurrentUser\My" | Where-Object {$_.Subject -match "CN=Invictus_IR-App"} | Where-Object {$_.Thumbprint -match "<Thumbprint>"} | Remove-Item`  
