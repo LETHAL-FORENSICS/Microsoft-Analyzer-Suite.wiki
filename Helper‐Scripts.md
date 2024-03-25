@@ -56,4 +56,11 @@ Import-PfxCertificate -FilePath "$env:USERPROFILE\Desktop\Invictus_IR-App.pfx" -
 ```  
 
 ## Updater.ps1
-Coming soon.
+
+**TL;DR**  
+Automated Installer/Updater for the Microsoft-Analyzer-Suite.  
+
+`.\Updater.ps1`  
+
+![Updater](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/630dc2bec5b66481b6a51951ba6277fe9db26eec/Wiki/Helper-Scripts/03.png)  
+**Fig 3:** Update all dependencies for Microsoft-Extractor-Suite and Microsoft-Analyzer-Suite :muscle:  
