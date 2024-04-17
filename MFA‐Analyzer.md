@@ -1,6 +1,11 @@
 ## TL;DR  
 MFA-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of the MFA status of all users extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/).  
 
+> [!NOTE] 
+*-MFA-AuthenticationMethods.csv and *-MFA-UserRegistrationDetails.csv must be in the same directory.  
+
+<br>  
+
 ![MFA-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a5df20c7ccb6ddedd16a7566ec89a96d23e32ca4/Wiki/MFA-Analyzer/01.png)  
 **Fig 1:** MFA-Analyzer (Microsoft 365 Developer Tenant)  
 
@@ -18,9 +23,6 @@ MFA-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of the
 
 ![MethodsRegistered](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a5df20c7ccb6ddedd16a7566ec89a96d23e32ca4/Wiki/MFA-Analyzer/06.png)  
 **Fig 6:** MethodsRegistered (Stats)  
-
-> [!NOTE] 
-*-MFA-AuthenticationMethods.csv and *-MFA-UserRegistrationDetails.csv must be in the same directory.  
 
 ## Links  
 [What authentication and verification methods are available in Microsoft Entra ID?](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods)  
