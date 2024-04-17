@@ -20,7 +20,7 @@ MFA-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of the
 **Fig 6:** MethodsRegistered (Stats)  
 
 > [!NOTE] 
-Get-MFA uses the Get-MgUserAuthenticationMethod cmdlet and the Get-MgReportAuthenticationMethodUserRegistrationDetails to get the MFA Status of all users.
+*-MFA-AuthenticationMethods.csv and *-MFA-UserRegistrationDetails.csv must be in the same directory.  
 
 ## Links  
 [What authentication and verification methods are available in Microsoft Entra ID?](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-methods)  
