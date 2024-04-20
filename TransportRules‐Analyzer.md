@@ -1,5 +1,7 @@
 ## TL;DR  
-TransportRules-Analyzer.ps1 is a simple PowerShell script utilized to beautify the transport rules data extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/).  
+TransportRules-Analyzer.ps1 is a simple PowerShell script utilized to beautify the transport rules information extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/).  
+
+Transport Rules (or mail flow rules) are similar to the Inbox Rules. The main difference is that the Transport Rule take action on messages while they're in transit, and not after the message is delivered to the mailbox. An adversary or insider threat may create/modify a transport rule to exfiltrate data or evade defenses.  
 
 <br>  
 
@@ -9,7 +11,7 @@ TransportRules-Analyzer.ps1 is a simple PowerShell script utilized to beautify t
 <br>  
 
 > [!NOTE] 
-A transport rule or mail flow rule is configured on the entire email flow of an organization and can only be configured by users with administrative roles/permissions. Its is a set of policies that allow organizations to apply specific actions and conditions to incoming or outgoing email messages.  
+A transport rule  is configured on the entire email flow of an organization and can only be configured by users with administrative roles/permissions. Its is a set of policies that allow organizations to apply specific actions and conditions to incoming or outgoing email messages.  
 
 ## Links  
 [Transport Rules (Mail Flow Rules) in Exchange Online](https://learn.microsoft.com/en-us/exchange/security-and-compliance/mail-flow-rules/mail-flow-rules)  
