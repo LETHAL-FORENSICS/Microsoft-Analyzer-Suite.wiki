@@ -25,3 +25,4 @@ OAuthPermissions-Analyzer.ps1 is a PowerShell script utilized to simplify the an
 ## Links  
 [M365_Oauth_Apps - Repository of suspicious Enterprise Applications (BEC)](https://github.com/randomaccess3/detections/blob/main/M365_Oauth_Apps/MaliciousOauthAppDetections.json)  
 [Microsoft Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference)  
+[App consent grant investigation](https://learn.microsoft.com/en-us/security/operations/incident-response-playbook-app-consent)  
