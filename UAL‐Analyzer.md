@@ -65,8 +65,8 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ASN-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/09.png)  
 **Fig 9:** ASN (Stats)  &#8594; Colorize your findings to track adversary activity
 
-![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/08.png)  
-**Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'
+![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/10.png)  
+**Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'  
 
 ![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/11.png)  
 **Fig 11:** MessageBox &#8594; Wake up! ;-)  
