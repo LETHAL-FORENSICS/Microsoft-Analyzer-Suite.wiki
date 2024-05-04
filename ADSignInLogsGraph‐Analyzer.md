@@ -12,8 +12,17 @@ ADSignInLogsGraph-Analyzer.ps1 is a PowerShell script utilized to simplify the a
 - Analytics (e.g. Adversary-in-the-Middle (AiTM) detection, Device Code authentication, Brute Force, Very Risky Authentication, etc.)  
 
 **Dependencies:**  
-- Create your free IPinfo account  
+- Create your free IPinfo account (Access Token required)  
   [https://ipinfo.io/signup?ref=cli](https://ipinfo.io/signup?ref=cli)
+
+- ImportExcel (PowerShell Module)  
+  https://github.com/dfinke/ImportExcel  
+
+- IPinfo CLI (Standalone Binary)  
+  https://github.com/ipinfo/cli  
+
+- xsv (Standalone Binary)  
+  https://github.com/BurntSushi/xsv
 
 <br>
 
