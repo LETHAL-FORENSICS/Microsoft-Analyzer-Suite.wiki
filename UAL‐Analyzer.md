@@ -1,6 +1,8 @@
 ## TL;DR  
 UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Microsoft 365 Unified Audit Logs (UAL) extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/).  
 
+<br>
+
 > [!NOTE]
 > Single User Audit only.
 
@@ -52,7 +54,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 **Fig 5:** Check 'Summary.txt' to spot new VPN-Services  
 
 ![Hunt-View](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/06.png)  
-**Fig 6:** Hunt.xlsx - Filter column 'ASN' by Color &#8594; Filter by Cell Color 'Red'  
+**Fig 6:** Hunt.xlsx - Filter column 'Country Name' or 'ASN' by Color &#8594; Filter by Cell Color 'Red'  
 
 ![Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/07.png)  
 **Fig 7:** Stats  
@@ -61,10 +63,10 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 **Fig 8:** ClientIP (Stats)  
 
 ![ASN-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/09.png)  
-**Fig 9:** ASN (Stats)  &#8594; Colorize your findings to track the adversary
+**Fig 9:** ASN (Stats)  &#8594; Colorize your findings to track adversary activity
 
 ![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/08.png)  
 **Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'
 
 ![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/11.png)  
-**Fig 11:** MessageBox &#8594; Wake up!  
+**Fig 11:** MessageBox &#8594; Wake up! ;-)  
