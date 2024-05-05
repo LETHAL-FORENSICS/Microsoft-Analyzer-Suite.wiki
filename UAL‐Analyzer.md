@@ -48,7 +48,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 **Fig 3:** UAL-Analyzer #2  
 
 ![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/04.png)  
-**Fig 4:** GeoIP-Mapping w/ IPinfo CLI ('Map_Authenticated-Operations')  
+**Fig 4:** GeoIP-Mapping w/ IPinfo CLI ('Map_Authenticated-Operations.txt')  
 
 ![VPN-Services](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/05.png)  
 **Fig 5:** Check 'Summary.txt' to spot new VPN-Services  
