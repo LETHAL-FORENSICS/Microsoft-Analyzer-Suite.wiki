@@ -3,7 +3,7 @@ Users-Analyzer.ps1 is a simple PowerShell script utilized to beautify the user a
 
 <br>  
 
-![Users-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/86a5704c75c1b6d5c97ff795fc4b9eb11b4d740d/Wiki/Users-Analyzer/01.pngg)  
+![Users-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/86a5704c75c1b6d5c97ff795fc4b9eb11b4d740d/Wiki/Users-Analyzer/01.png)  
 **Fig 1:** Users-Analyzer    
 
 ## Links  
