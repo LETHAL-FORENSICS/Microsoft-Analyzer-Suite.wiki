@@ -17,7 +17,7 @@ Users-Analyzer.ps1 is a simple PowerShell script utilized to beautify the user a
 | Mail | The SMTP address for the user. |
 | CreateDateTime | The date and time the user was created (UTC). |
 | LastPasswordChangeTime | The time when this Microsoft Entra user last changed their password or when their password was created, whichever date the latest action was performed (UTC). |
-| DeleteddateTime | The date and time the user was deleted (UTC). |
+| DeletedDateTime | The date and time the user was deleted (UTC). |
 | JobTitle | The user's job title. |
 | Department | The name of the department in which the user works. |
 | OfficeLocation | 	The office location in the user's place of business. |
