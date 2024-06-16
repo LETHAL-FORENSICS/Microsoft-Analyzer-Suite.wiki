@@ -74,5 +74,8 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
 **Fig 12:** SessionIds Duration 
 
-![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/13.png)  
-**Fig 13:** MessageBox &#8594; Wake up! ;-)  
+![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9c4763d72719732ef6217482ace3909587a86b37/Wiki/UAL-Analyzer/13.png)  
+**Fig 13:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
+
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9c4763d72719732ef6217482ace3909587a86b37/Wiki/UAL-Analyzer/14.png)  
+**Fig 14:** MessageBox &#8594; Wake up! ;-)  
