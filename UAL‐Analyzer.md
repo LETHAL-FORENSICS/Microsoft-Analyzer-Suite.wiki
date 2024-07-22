@@ -68,14 +68,17 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/10.png)  
 **Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'  
 
-![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/11.png)  
+![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/11.png)  
 **Fig 11:** Suspicious SesionIds 
 
 ![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
 **Fig 12:** SessionIds Duration 
 
-![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9c4763d72719732ef6217482ace3909587a86b37/Wiki/UAL-Analyzer/13.png)  
-**Fig 13:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
+![SuspiciousTimespan](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/13.png)  
+**Fig 13:** Find-AiTMSuspiciousUserLogin detects consecutive user logins from different ClientIPs and ASN which occur within about 30 seconds
 
-![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9c4763d72719732ef6217482ace3909587a86b37/Wiki/UAL-Analyzer/14.png)  
-**Fig 14:** MessageBox &#8594; Wake up! ;-)  
+![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/14.png)  
+**Fig 14:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
+
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/15.png)  
+**Fig 15:** MessageBox &#8594; Wake up! ;-)  
