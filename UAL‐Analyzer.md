@@ -76,7 +76,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
 **Fig 12:** SessionIds Duration 
 
-![SuspiciousTimespan](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/13.png)  
+![SuspiciousTimespan](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c12cc2ec43ec0386e6791fafaed57879f9d36293/Wiki/UAL-Analyzer/13.png)  
 **Fig 13:** Detect consecutive user logins from different ClientIPs and ASN which occur within about 30 seconds
 
 ![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/14.png)  
