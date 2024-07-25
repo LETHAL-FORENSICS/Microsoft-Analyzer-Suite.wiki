@@ -70,7 +70,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/10.png)  
 **Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'  
 
-![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/11.png)  
+![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/875e6984027b89aa95ca414852958db88305a88f/Wiki/UAL-Analyzer/11.png)  
 **Fig 11:** Suspicious SessionIds 
 
 ![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
