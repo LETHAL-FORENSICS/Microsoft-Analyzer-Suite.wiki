@@ -15,7 +15,7 @@ MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M36
 **Fig 2:** Hunt.xlsx - Filter column 'Country Name' or 'ASN' by Color &#8594; Filter by Cell Color 'Red'
 
 ![ASN](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/03.png)  
-**Fig 3:** ASN (Stats)
+**Fig 3:** ASN (Stats) w/ ASN Blacklisting and ASN Whitelisting
 
 ![Country](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/04.png)  
 **Fig 4:** Country (Stats)
