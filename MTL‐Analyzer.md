@@ -1,5 +1,5 @@
 ## TL;DR  
-MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M365 Message Trace Logs extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/). Message Trace Logs are useful for identifying suspicious messages sent by attackers from compromised accounts, and can also aid in identifying initial phishing emails if phishing was used for initial access.  
+MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M365 Message Trace Logs extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/). Message Trace Logs are useful for identifying suspicious messages sent by attackers from compromised accounts, and can also aid in identifying initial phishing emails.  
 
 <br>
 
