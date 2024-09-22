@@ -43,11 +43,11 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![File-Browser](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/01.png)  
 **Fig 1:** Select your 'UAL-Combined.csv' file
 
-![UAL-Analyzer-1](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/02.png)  
-**Fig 2:** UAL-Analyzer #1  
+![UAL-Analyzer-1](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/2861f02e023ca1e79392d4526d710793ddeccc63/Wiki/UAL-Analyzer/02.png)  
+**Fig 2:** UAL-Analyzer #1 (PowerShell 7)  
 
 ![UAL-Analyzer-2](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/03.png)  
-**Fig 3:** UAL-Analyzer #2  
+**Fig 3:** UAL-Analyzer #2 (PowerShell 5.1)  
 
 ![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/04.png)  
 **Fig 4:** GeoIP-Mapping w/ IPinfo CLI ('Map_Authenticated-Operations.txt')  
@@ -70,7 +70,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/10.png)  
 **Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'  
 
-![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/875e6984027b89aa95ca414852958db88305a88f/Wiki/UAL-Analyzer/11.png)  
+![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/2861f02e023ca1e79392d4526d710793ddeccc63/Wiki/UAL-Analyzer/11.png)  
 **Fig 11:** Suspicious SessionIds 
 
 ![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
