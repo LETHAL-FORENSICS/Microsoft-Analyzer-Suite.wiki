@@ -42,7 +42,7 @@ MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M36
 **Fig 7:** Subject / Delivery Status - Outbound (Stats) &#8594; Outgoing Spam
 
 ![Outbound-Messages](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/08.png)  
-**Fig 7:** Outbound Messages (Line Chart)
+**Fig 8:** Outbound Messages (Line Chart)
 
 ![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b17f597aa4b39e856f6158d79fbdc1b532fb1ad3/Wiki/MTL-Analyzer/09.png)  
 **Fig 9:** GeoIP-Mapping w/ IPinfo CLI ('Map-All.txt')
