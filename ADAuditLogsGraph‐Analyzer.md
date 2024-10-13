@@ -7,10 +7,10 @@ Microsoft Entra Audit Logs play a crucial role in detecting and mitigating vario
 
 <br>
 
-![ADAuditLogsGraph-Analyzer](Link01)  
+![ADAuditLogsGraph-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/01.png)  
 **Fig 1:** ADAuditLogsGraph-Analyzer  
 
-![Hunt-View](Link02)  
+![Hunt-View](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/02.png)  
 **Fig 2:** Hunt.xlsx - Filter column 'Activity', 'Country Name' or 'ASN' by Color &#8594; Filter by Cell Color 'Red'
 
 <br>
@@ -20,25 +20,25 @@ Microsoft Entra Audit Logs play a crucial role in detecting and mitigating vario
 
 <br>
 
-![ActivityDisplayName](Link03)  
+![ActivityDisplayName](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/03.png)  
 **Fig 3:** Activity (Stats)  
 
-![StatusReason](Link04)  
+![StatusReason](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/04.png)  
 **Fig 4:** StatusReason (Stats)  
 
-![ASN](Link05)  
+![ASN](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/05.png)  
 **Fig 5:** ASN (Stats) w/ ASN Blacklisting and ASN Whitelisting  
 
-![Country](Link06)  
+![Country](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/06.png)  
 **Fig 6:** Country (Stats)  
 
-![User-Agent](Link07)  
+![User-Agent](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/07.png)  
 **Fig 7:** User-Agent (Stats)  
 
-![GeoIP-Mapping](Link08)  
+![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/08.png)  
 **Fig 8:** GeoIP-Mapping w/ IPinfo CLI ('Map.txt')  
 
-![MessageBox](Link09)  
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/92b1ead71727f65fa1791fbf38d2970f07adfe58/Wiki/ADAuditLogsGraph-Analyzer/09.png)  
 **Fig 9:** MessageBox 
 
 ## Links  
