@@ -8,7 +8,7 @@ MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M36
 
 <br> 
 
-![MTL-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/4be2f246b76242773b7347eaf059c3f1786b35a1/Wiki/MTL-Analyzer/01.png)  
+![MTL-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b17f597aa4b39e856f6158d79fbdc1b532fb1ad3/Wiki/MTL-Analyzer/01.jpg)  
 **Fig 1:** MTL-Analyzer
 
 ![Hunt-View](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/02.png)  
@@ -38,14 +38,17 @@ MTL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M36
 | Quarantined | The message was quarantined (as spam, bulk mail, or phishing). |
 | Resolved | The message was redirected to a new recipient address based on an Active Directory look up. When this event happens, the original recipient address is listed in a separate row in the message trace along with the final delivery status for the message. |
 
-![Subject-Status](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/07.png)  
+![Subject-Status](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b17f597aa4b39e856f6158d79fbdc1b532fb1ad3/Wiki/MTL-Analyzer/07.png)  
 **Fig 7:** Subject / Delivery Status - Outbound (Stats) &#8594; Outgoing Spam
 
-![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/08.png)  
-**Fig 8:** GeoIP-Mapping w/ IPinfo CLI ('Map-All.txt')
+![Outbound-Messages](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/08.png)  
+**Fig 7:** Outbound Messages (Line Chart)
 
-![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/MTL-Analyzer/09.png)  
-**Fig 9:** MessageBox
+![GeoIP-Mapping](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b17f597aa4b39e856f6158d79fbdc1b532fb1ad3/Wiki/MTL-Analyzer/09.png)  
+**Fig 9:** GeoIP-Mapping w/ IPinfo CLI ('Map-All.txt')
+
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b17f597aa4b39e856f6158d79fbdc1b532fb1ad3/Wiki/MTL-Analyzer/10.png)  
+**Fig 10:** MessageBox
 
 ## Links  
 [Microsft-Extractor-Suite: Get-MessageTraceLog](https://microsoft-365-extractor-suite.readthedocs.io/en/latest/functionality/MessageTraceLog.html)  
