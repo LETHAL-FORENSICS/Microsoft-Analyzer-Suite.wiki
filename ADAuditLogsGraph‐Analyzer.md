@@ -3,7 +3,7 @@ ADAuditLogsGraph-Analyzer.ps1 is a PowerShell script utilized to simplify the an
 
 Microsoft Entra Audit Logs (previously AD Audit Logs) are found at the tenant layer and include the history of all logged events (e.g. changes to applications, groups, users, and licenses) executed within a particular tenant.
 
-Microsoft Entra Audit Logs play a crucial role in detecting and mitigating various security threats in your Microsoft Entra ID environment (e.g. Account Compromise, Role Escalation, Group Membership Changes, Configuration Changes, Malicious Application Activities, User Deletion or Suspension, License Assignment, etc.).
+These logs play a crucial role in detecting and mitigating various security threats in your Microsoft Entra ID environment (e.g. Account Compromise, Role Escalation, Group Membership Changes, Configuration Changes, Malicious Application Activities, User Deletion or Suspension, License Assignment, etc.).
 
 <br>
 
@@ -16,7 +16,7 @@ Microsoft Entra Audit Logs play a crucial role in detecting and mitigating vario
 <br>
 
 > [!NOTE]
-> Always filter columns 'Initiated By (UPN)' and 'TargetResources (UPN)' by your UPN of interest.
+> Always filter columns 'Initiated By (UPN)' and 'TargetResources (UPN)' by your UPN of interest!
 
 <br>
 
