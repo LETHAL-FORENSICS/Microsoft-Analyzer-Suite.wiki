@@ -37,6 +37,7 @@ You can specify the output directory with following command (Default is "$env:US
 > The subdirectory 'UAL-Analyzer' is automatically created.  
 
 <br>
+Happy Hunting! :detective:
 
 ## License  
 This project is licensed under the MIT License - see the LICENSE file for details.  
