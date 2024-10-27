@@ -1,1 +1,38 @@
 Welcome to the Microsoft-Analyzer-Suite Wiki!
+
+# Overview  
+This suite contains multiple PowerShell scripts for analyzing data from Microsoft 365 and Microsoft Entra ID extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus Incident Response](https://www.invictus-ir.com/).  
+
+## Prerequisites  
+1. Windows PowerShell 5.1 or newer.
+
+## Setup
+1. Clone this GitHub repository or download the ZIP archive.  
+2. Create your free IPinfo account (Access Token required).  
+   [https://ipinfo.io/signup?ref=cli](https://ipinfo.io/signup?ref=cli)  
+3. Enter your personal IPinfo Access Token within `Config.ps1`  
+   `$script:Token = "access_token" # Please insert your Access Token here (Default: access_token)`
+4. Install [ImportExcel](https://github.com/dfinke/ImportExcel) PowerShell module to import/export Excel spreadsheets, without Excel. 
+   ```powershell
+   Install-Module -Name ImportExcel
+   ```  
+5. Run the specific script in PowerShell (e.g. UAL-Analyzer.ps1).  
+
+## Usage  
+Open PowerShell and navigate to the directory containing UAL-Analyzer.ps1 and simply run the script with following command:  
+`.\UAL-Analyzer.ps1`
+
+![File-Browser](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/01.png)  
+**Fig 1:** Select your 'UAL-Combined.csv' file     
+
+You can skip the file selection dialog and provide the file path to your log file with following command:  
+`.\UAL-Analyzer.ps1 -Path "$env:USERPROFILE\Desktop\UAL-Combined.csv"`  
+
+You can specify the output directory with following command (Default is "$env:USERPROFILE\Desktop\UAL-Analyzer"):   
+`.\UAL-Analyzer.ps1 -Path "H:\Microsoft-Extractor-Suite\UAL-Combined.csv" -OutputDir "H:\Microsoft-Analyzer-Suite"`  
+
+> [!NOTE]
+> The subdirectory 'UAL-Analyzer' is automatically created.  
+
+## License  
+This project is licensed under the MIT License - see the LICENSE file for details.  
