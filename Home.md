@@ -20,7 +20,7 @@ This suite contains multiple PowerShell scripts for analyzing data from Microsof
 5. Run the specific script in PowerShell (e.g. UAL-Analyzer.ps1).  
 
 ## Usage  
-Open PowerShell and navigate to the directory containing UAL-Analyzer.ps1 and simply run the script with following command:  
+Open PowerShell and navigate to the directory containing UAL-Analyzer.ps1 and run the script with following command:  
 `.\UAL-Analyzer.ps1`
 
 ![File-Browser](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/01.png)  
