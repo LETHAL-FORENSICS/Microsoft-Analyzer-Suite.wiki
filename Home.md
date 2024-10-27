@@ -12,7 +12,8 @@ This suite contains multiple PowerShell scripts for analyzing data from Microsof
    [https://ipinfo.io/signup?ref=cli](https://ipinfo.io/signup?ref=cli)  
 3. Enter your personal IPinfo Access Token within `Config.ps1`  
    `$script:Token = "access_token" # Please insert your Access Token here (Default: access_token)`
-4. Install [ImportExcel](https://github.com/dfinke/ImportExcel) PowerShell module to import/export Excel spreadsheets, without Excel. 
+4. Install [ImportExcel](https://github.com/dfinke/ImportExcel) PowerShell module to import/export Excel spreadsheets, without Excel.  
+
    ```powershell
    Install-Module -Name ImportExcel
    ```  
