@@ -1,4 +1,4 @@
-Welcome to the Microsoft-Analyzer-Suite Wiki!
+Welcome to the Microsoft-Analyzer-Suite Wiki! :rocket:
 
 # Overview  
 This suite contains multiple PowerShell scripts for analyzing data from Microsoft 365 and Microsoft Entra ID extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus Incident Response](https://www.invictus-ir.com/).  
