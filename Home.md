@@ -38,7 +38,3 @@ You can specify the output directory with following command (Default is "$env:US
 
 <br>
 Happy Hunting! :detective:
-<br>
-
-## License  
-This project is licensed under the MIT License - see the LICENSE file for details.  
