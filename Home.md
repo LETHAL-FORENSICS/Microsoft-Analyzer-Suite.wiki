@@ -36,4 +36,20 @@ You can specify the output directory with following command (Default is "$env:US
 > [!NOTE]
 > The subdirectory 'UAL-Analyzer' is automatically created.  
 
+## Get-Help  
+Display basic help information about a script:  
+```powershell
+Get-Help -Name C:\Tools\Microsoft-Analyzer-Suite\ADSignInLogsGraph-Analyzer.ps1
+``` 
+
+Display examples of using a script
+```powershell
+Get-Help -Name C:\Tools\Microsoft-Analyzer-Suite\ADSignInLogsGraph-Analyzer.ps1 -Examples
+```
+
+Display detailed information about a script:
+```powershell
+Get-Help -Name C:\Tools\Microsoft-Analyzer-Suite\ADSignInLogsGraph-Analyzer.ps1 -Detailed
+```
+</br>
 Happy Hunting! :detective:
