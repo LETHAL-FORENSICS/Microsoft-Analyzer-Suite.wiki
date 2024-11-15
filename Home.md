@@ -51,5 +51,6 @@ Display detailed information about a script:
 ```powershell
 Get-Help -Name C:\Tools\Microsoft-Analyzer-Suite\ADSignInLogsGraph-Analyzer.ps1 -Detailed
 ```
-</br>
+
+<br>
 Happy Hunting! :detective:
