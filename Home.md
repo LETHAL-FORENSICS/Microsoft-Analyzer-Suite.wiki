@@ -7,7 +7,7 @@ This suite contains multiple PowerShell scripts for analyzing data from Microsof
 1. Windows PowerShell 5.1 or newer.
 
 ## Setup
-1. Clone this GitHub repository or download the ZIP archive.  
+1. Download the latest version of the <b>Microsoft-Analyzer-Suite</b> from the [Releases](https://github.com/evild3ad/Microsoft-Analyzer-Suite/releases/latest) section.  
 2. Create your free IPinfo account (Access Token required).  
    [https://ipinfo.io/signup?ref=cli](https://ipinfo.io/signup?ref=cli)  
 3. Enter your personal IPinfo Access Token within `Config.ps1`  
