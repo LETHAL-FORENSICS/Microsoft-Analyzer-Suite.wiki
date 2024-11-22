@@ -1,8 +1,5 @@
-# Frequently Asked Questions (FAQ) 
-
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-  - [How can I verify the digital signature of a script file?](#how-can-i-verify-the-digital-signature-of-a-script-file)
-  - [How can I check a suspicious IP address?](#how-can-i-check-a-suspicious-ip-address)
+- [How can I verify the digital signature of a script file?](#how-can-i-verify-the-digital-signature-of-a-script-file)
+- [How can I check a suspicious IP address?](#how-can-i-check-a-suspicious-ip-address)
 
 <a name="how-can-i-verify-the-digital-signature"></a>
 ## How can I verify the digital signature of a script file?
