@@ -10,16 +10,18 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 
 **Features:**
 - Beautified Excel Sheets w/ Conditional Formatting  
-- Data Enrichment w/ IP Intelligence  
+- Data Enrichment w/ [IP Intelligence](https://ipinfo.io/products/ip-geolocation-api)  
+- Data Enrichment w/ [Microsoft First Party App Name Lookup](https://github.com/merill/microsoft-info/blob/main/_info/MicrosoftApps.csv)
 - (Enterprise) Application Blacklist  
 - ASN Blacklist  
 - Country Blacklist  
+- UserAgent Blacklist
 - Multiple Statistics (e.g. ASN, ClientIP, ClientInfoString) and Line Charts  
 - GeoIP Mapping  
 - Detects Suspicious Operations (e.g. Inbox Rules, Transport Rules, etc.)  
 - Suspicious SessionIds and Sessions Duration
 - Find-AiTMSuspiciousUserLogin via Timespan operator (Special thanks to [Frank Lindenblatt](https://github.com/Flittermelint))
-- Mailbox Auditing  
+- Mailbox Auditing (e.g. MailItemsAccessed)  
 - SharePoint Auditing  
 - and much more  
 
@@ -67,8 +69,8 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ASN-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/09.png)  
 **Fig 9:** ASN (Stats)  &#8594; Colorize your findings to track adversary activity
 
-![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c7023e8e588707e5120f2459dc8519ee36d7756f/Wiki/UAL-Analyzer/10.png)  
-**Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy'  
+![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/10.png)  
+**Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy' and 'Client=WebServices;eM Client'  
 
 ![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/2861f02e023ca1e79392d4526d710793ddeccc63/Wiki/UAL-Analyzer/11.png)  
 **Fig 11:** Suspicious SessionIds 
@@ -82,5 +84,8 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/14.png)  
 **Fig 14:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
 
-![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/15.png)  
-**Fig 15:** MessageBox &#8594; Wake up! ;-)  
+![MailItemsAccessed-AppId](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/15.png)  
+**Fig 15:** Investigating Mailbox Synchronization (MailItemsAcessed by ApplicationId &#8594; InternetMessageId)
+
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/16.png)  
+**Fig 16:** MessageBox &#8594; Wake up! ;-)  
