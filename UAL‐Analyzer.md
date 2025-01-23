@@ -85,7 +85,7 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 **Fig 14:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
 
 ![MailItemsAccessed-AppId](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/15.png)  
-**Fig 15:** Investigating Mailbox Synchronization (MailItemsAcessed by ApplicationId &#8594; InternetMessageId)
+**Fig 15:** Investigating Mailbox Synchronization (MailItemsAcessed by ApplicationId &#8594; Count by InternetMessageId)
 
 ![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/16.png)  
 **Fig 16:** MessageBox &#8594; Wake up! ;-)  
