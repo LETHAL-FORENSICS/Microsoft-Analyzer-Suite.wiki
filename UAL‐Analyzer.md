@@ -72,20 +72,23 @@ UAL-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of Mic
 ![ClientInfoString-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/10.png)  
 **Fig 10:** ClientInfoString (Stats) &#8594; 'Client=OWA;Action=ViaProxy' and 'Client=WebServices;eM Client'  
 
-![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/2861f02e023ca1e79392d4526d710793ddeccc63/Wiki/UAL-Analyzer/11.png)  
-**Fig 11:** Suspicious SessionIds 
+![UserAgent-Stats](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/main/Wiki/UAL-Analyzer/11.png)  
+**Fig 11:** UserAgent (Stats)  
 
-![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/e1bd92d0188df8d253d88ba1bd83497dc72329c5/Wiki/UAL-Analyzer/12.png)  
-**Fig 12:** SessionIds Duration 
+![Suspicious-SessionIds](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/12.png)  
+**Fig 12:** Suspicious SessionIds 
 
-![SuspiciousTimespan](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/c12cc2ec43ec0386e6791fafaed57879f9d36293/Wiki/UAL-Analyzer/13.png)  
-**Fig 13:** Detect consecutive user logins from different ClientIPs and ASN which occur within about 30 seconds
+![SessionIds-Duration](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/13.png)  
+**Fig 13:** SessionIds Duration 
 
-![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/7c92e59a3f89aac3be88a552cd38b408ac6c18fe/Wiki/UAL-Analyzer/14.png)  
-**Fig 14:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
+![SuspiciousTimespan](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/14.png)  
+**Fig 14:** Detect consecutive user logins from different ClientIPs and ASN which occur within about 30 seconds
 
-![MailItemsAccessed-AppId](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/15.png)  
-**Fig 15:** Investigating Mailbox Synchronization (MailItemsAcessed by ApplicationId &#8594; Count by InternetMessageId)
+![Operations](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/15.png)  
+**Fig 15:** Operations (Line Chart) &#8594; Helps you to identify anomalies!  
 
-![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/9623ad9314fef3cf320059c36ff14bea0e993838/Wiki/UAL-Analyzer/16.png)  
-**Fig 16:** MessageBox &#8594; Wake up! ;-)  
+![MailItemsAccessed-AppId](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/16.png)  
+**Fig 16:** Investigating Mailbox Synchronization (MailItemsAcessed by ApplicationId &#8594; Count by InternetMessageId)
+
+![MessageBox](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/a096e0d0bbcafce0a96b4b14f5a584d98cb93d97/Wiki/UAL-Analyzer/17.png)  
+**Fig 17:** MessageBox &#8594; Wake up! ;-)  
