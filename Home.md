@@ -10,8 +10,8 @@ This suite contains multiple PowerShell scripts for analyzing data from Microsof
 1. Download the latest version of the <b>Microsoft-Analyzer-Suite</b> from the [Releases](https://github.com/evild3ad/Microsoft-Analyzer-Suite/releases/latest) section.  
 2. Create your free IPinfo account (Access Token required).  
    [https://ipinfo.io/signup?ref=cli](https://ipinfo.io/signup?ref=cli)  
-3. Enter your personal IPinfo Access Token within `Config.ps1`  
-   `$script:Token = "access_token" # Please insert your Access Token here (Default: access_token)`
+3. Enter your personal IPinfo Access Token within `Config.json`  
+   `"AccessToken": "access_token" # Please insert your Access Token here (Default: access_token)`
 4. Install [ImportExcel](https://github.com/dfinke/ImportExcel) PowerShell module to import/export Excel spreadsheets, without Excel.  
 
    ```powershell
