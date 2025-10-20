@@ -25,13 +25,13 @@ These differences make workload identities harder to manage and put them at high
 ![ServicePrincipal-Analyzer](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/01.png)  
 **Fig 1:** ServicePrincipal-Analyzer  
 
-![Hunt-View](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/02.png)  
+![Hunt-View](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/0de9535e717f78c091b06d9575cac66bedeb25d2/Wiki/ServicePrincipal-Analyzer/02.png)  
 **Fig 2:** Hunt.xlsx  
 
 ![Line-Chart](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/03.png)  
 **Fig 3:** Successful Sign-Ins (Line Chart) for every single Enterprise Application  
 
-![AppDisplayName-ApplicationType](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/04.png)  
+![AppDisplayName-ApplicationType](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/0de9535e717f78c091b06d9575cac66bedeb25d2/Wiki/ServicePrincipal-Analyzer/04.png)  
 **Fig 4:** AppDisplayName / ApplicationType (Stats)  
 
 ![CredentialKeyId](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/05.png)  
