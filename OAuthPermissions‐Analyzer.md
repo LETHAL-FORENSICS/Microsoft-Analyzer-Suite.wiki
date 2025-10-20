@@ -1,7 +1,7 @@
 ## TL;DR  
 OAuthPermissions-Analyzer.ps1 is a PowerShell script utilized to simplify the analysis of M365 OAuth Permissions extracted via [Microsoft-Extractor-Suite](https://github.com/invictus-ir/Microsoft-Extractor-Suite) by [Invictus-IR](https://www.invictus-ir.com/).  
 
-![MFA-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b608f511743469cbf62b82fd6ad9f9632a89a1ff/Wiki/OAuthPermissions-Analyzer/01.png)  
+![OAuthPermissions-Analyzer](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b608f511743469cbf62b82fd6ad9f9632a89a1ff/Wiki/OAuthPermissions-Analyzer/01.png)  
 **Fig 1:** OAuthPermissions-Analyzer  
 
 ![Application-Permissions](https://github.com/evild3ad/Microsoft-Analyzer-Suite/blob/b608f511743469cbf62b82fd6ad9f9632a89a1ff/Wiki/OAuthPermissions-Analyzer/02.png)  
