@@ -38,7 +38,7 @@ These differences make workload identities harder to manage and put them at high
 **Fig 5:** CredentialKeyId (Stats)  
 
 ![ServicePrincipalName](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/06.png)  
-**Fig 6:** ServicePrincipalname (Stats)  
+**Fig 6:** ServicePrincipalName (Stats)  
 
 ![ServicePrincipalName-CredentialKeyId](https://github.com/LETHAL-FORENSICS/Microsoft-Analyzer-Suite/blob/f3ccc9ebd2f569813de20e9288fa50b3bdc5134d/Wiki/ServicePrincipal-Analyzer/07.png)  
 **Fig 7:** ServicePrincipalName / CredentialKeyId (Stats)  &#8594; Number of Credentials  
