@@ -3,7 +3,7 @@ ServicePrincipal-Analyzer.ps1 is a PowerShell script utilized to simplify the an
 
 Unlike interactive and non-interactive user sign-ins, service principal sign-ins don't involve a user (App-Only Context).  
 
-Instead, they're sign-ins by any nonuser account, such as apps or service principals (except managed identity sign-in, which are in included only in the managed identity sign-in log). In these sign-ins, the app or service provides its own credential, such as a certificate or app secret to authenticate or access resources.
+Instead, they're sign-ins by any nonuser account, such as apps or service principals (except managed identity sign-in, which are included only in the managed identity sign-in log). In these sign-ins, the app or service provides its own credential, such as a certificate or app secret to authenticate or access resources.
 
 Microsoft Entra ID Protection can detect, investigate, and remediate workload identities to protect applications and service principals in addition to user identities. 
 
